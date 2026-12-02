@@ -8,6 +8,7 @@
         <option value="$PROJECT_DIR$/codeSource_correctionProsit/backend/eureka/pom.xml" />
         <option value="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/pom.xml" />
         <option value="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/pom.xml" />
+        <option value="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/pom.xml" />
       </list>
     </option>
   </component>

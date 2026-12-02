@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="Eureka-Server" />
         <module name="apiGatewy" />
+        <module name="candidat" />
         <module name="job" />
         <module name="canditature" />
       </profile>
@@ -17,6 +18,7 @@
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="Eureka-Server" options="-parameters" />
       <module name="apiGatewy" options="-parameters" />
+      <module name="candidat" options="-parameters" />
       <module name="canditature" options="-parameters" />
       <module name="job" options="-parameters" />
     </option>

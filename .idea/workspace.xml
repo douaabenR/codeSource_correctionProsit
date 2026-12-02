@@ -5,8 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e31c6077-15ac-4e1d-8f8c-d0c9d36ef358" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/src/test/java/com/awd/candidat/CandidatApiIntegrationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/src/test/java/com/awd/candidat/CandidatApiIntegrationTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/java/esprit/canditature/CandidatureRestApi.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/java/esprit/canditature/Service/CandidatureRestApi.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/java/esprit/canditature/CanditatureApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/java/esprit/canditature/Service/CanditatureApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/test/java/esprit/canditature/CanditatureApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/test/java/esprit/canditature/CanditatureApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/src/test/java/com/awd/job/JobApiIntegrationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/src/test/java/com/awd/job/JobApiIntegrationTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/documentation/apigatewy/instance candidature.png" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -17,6 +29,23 @@
     <execution>
       <executable />
     </execution>
+  </component>
+  <component name="DatabaseLocalColorSettings">
+    <colors>
+      <entry key="8df74f0d-8256-439b-9af0-8c5815c9cdbd" value="" />
+    </colors>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="63" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Record" />
+        <option value="Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -34,61 +63,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="2.2305874437214727E-35" />
-      <entry key="MS500" value="1.9219210790994187E-7" />
-      <entry key="S2" value="0.03509446892161803" />
-      <entry key="S5" value="0.39682158768339176" />
-      <entry key="S10" value="0.8911311423574911" />
-      <entry key="S30" value="1.6077618064490178" />
-      <entry key="S60" value="2.168911236410587" />
-      <entry key="M2" value="2.947606609853012" />
-      <entry key="M5" value="4.022888154046386" />
-      <entry key="M10" value="6.186051155369644" />
-      <entry key="M15" value="9.410163511058204" />
-      <entry key="M30" value="20.7465354280833" />
-      <entry key="H1" value="45.659853943484805" />
-      <entry key="H2" value="89.67903240713525" />
-      <entry key="H4" value="143.10526894124564" />
-      <entry key="D1" value="232.69752202721074" />
-      <entry key="W1" value="255.82826289448974" />
+      <entry key="MS100" value="1.32175640310325" />
+      <entry key="MS500" value="3.3943231926330344" />
+      <entry key="S2" value="9.705196721757442" />
+      <entry key="S5" value="17.421385210143054" />
+      <entry key="S10" value="24.2897194426154" />
+      <entry key="S30" value="32.274955973362594" />
+      <entry key="S60" value="34.95736025153352" />
+      <entry key="M2" value="36.43039715983564" />
+      <entry key="M5" value="37.360474406216944" />
+      <entry key="M10" value="37.733786629589645" />
+      <entry key="M15" value="38.182884520508544" />
+      <entry key="M30" value="42.05211920011198" />
+      <entry key="H1" value="58.17325300054126" />
+      <entry key="H2" value="97.71418047339805" />
+      <entry key="H4" value="155.60069354036733" />
+      <entry key="D1" value="266.7295295826066" />
+      <entry key="W1" value="297.39905739033924" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0000000000000593" />
-      <entry key="M2" value="1.0000002434816977" />
-      <entry key="M5" value="1.002262489272364" />
-      <entry key="M10" value="1.0475666340536993" />
-      <entry key="M15" value="1.1314103185879867" />
-      <entry key="M30" value="1.3847431834703186" />
-      <entry key="H1" value="2.0271497757104013" />
-      <entry key="H2" value="3.929718415976834" />
-      <entry key="H4" value="6.909649123537244" />
-      <entry key="D1" value="12.345196962881108" />
-      <entry key="W1" value="13.748290177212318" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.3773617201772954E-288" />
+      <entry key="S10" value="1.4742795581799297E-144" />
+      <entry key="S30" value="1.74668311879133E-48" />
+      <entry key="S60" value="1.8606578623758022E-24" />
+      <entry key="M2" value="1.9268838770366675E-12" />
+      <entry key="M5" value="3.125527611987974E-5" />
+      <entry key="M10" value="0.008087752850835942" />
+      <entry key="M15" value="0.05324551944718432" />
+      <entry key="M30" value="0.3767989778659741" />
+      <entry key="H1" value="1.2029414146572521" />
+      <entry key="H2" value="3.106985351080295" />
+      <entry key="H4" value="6.278983604155481" />
+      <entry key="D1" value="12.841350821829538" />
+      <entry key="W1" value="14.667424500673155" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.0016423758110424107" />
-      <entry key="MS500" value="0.27739255930382056" />
-      <entry key="S2" value="0.7607797929820741" />
-      <entry key="S5" value="1.276278696187719" />
-      <entry key="S10" value="1.828811331921984" />
-      <entry key="S30" value="2.5864835140915283" />
-      <entry key="S60" value="3.1581853397653648" />
-      <entry key="M2" value="3.9422059420333095" />
-      <entry key="M5" value="5.022954564399773" />
-      <entry key="M10" value="7.232320870695061" />
-      <entry key="M15" value="10.54046424657203" />
-      <entry key="M30" value="22.1302031352907" />
-      <entry key="H1" value="47.68533975962818" />
-      <entry key="H2" value="93.60654544925687" />
-      <entry key="H4" value="150.0129625848066" />
-      <entry key="D1" value="245.04217385337358" />
-      <entry key="W1" value="269.57646772305014" />
+      <entry key="MS100" value="1.2735039353445592" />
+      <entry key="MS500" value="3.3655004723373314" />
+      <entry key="S2" value="9.683741319619616" />
+      <entry key="S5" value="17.40582190860719" />
+      <entry key="S10" value="24.278823367377214" />
+      <entry key="S30" value="32.27011576476959" />
+      <entry key="S60" value="34.954737126187005" />
+      <entry key="M2" value="36.429029844838105" />
+      <entry key="M5" value="37.35994413398528" />
+      <entry key="M10" value="37.741527352093485" />
+      <entry key="M15" value="38.23566614055009" />
+      <entry key="M30" value="42.42787584835435" />
+      <entry key="H1" value="59.37450981415592" />
+      <entry key="H2" value="100.81897880677647" />
+      <entry key="H4" value="161.87762605895296" />
+      <entry key="D1" value="279.5702555365539" />
+      <entry key="W1" value="312.06638220958183" />
     </decayedShown>
   </component>
   <component name="PhpDebugGeneral" listening_started="true" />
@@ -100,45 +129,50 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3MOCExJlzg7tmg8VLqm7GtqWV1Z" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.EurekaApplication.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHELLCHECK.PATH": "C:\\Users\\douaa\\AppData\\Roaming\\JetBrains\\IntelliJIdea2026.2\\plugins\\Shell Script\\shellcheck.exe",
-    "Spring Boot.ApiGatewyApplication.executor": "Debug",
-    "Spring Boot.CandidatApplication.executor": "Run",
-    "Spring Boot.CanditatureApplication.executor": "Run",
-    "Spring Boot.EurekaApplication.executor": "Run",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/douaa/Downloads/codeSource_correctionProsit",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "run.configurations.included.in.services": "true",
-    "settings.editor.selected.configurable": "MavenSettings",
-    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.EurekaApplication.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHELLCHECK.PATH&quot;: &quot;C:\\Users\\douaa\\AppData\\Roaming\\JetBrains\\IntelliJIdea2026.2\\plugins\\Shell Script\\shellcheck.exe&quot;,
+    &quot;Spring Boot.ApiGatewyApplication.executor&quot;: &quot;Debug&quot;,
+    &quot;Spring Boot.CandidatApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.CanditatureApplication.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.EurekaApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/douaa/Downloads/codeSource_correctionProsit&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;run.configurations.included.in.services&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propCompiler&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;
   }
-}]]></component>
+}</component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
@@ -163,7 +197,7 @@
         <entry key="SpringBootApplicationConfigurationType">
           <value>
             <map>
-              <entry key="ApiGatewyApplication" value="FAILED" />
+              <entry key="ApiGatewyApplication" value="STOPPED" />
               <entry key="CandidatApplication" value="FAILED" />
               <entry key="EurekaApplication" value="STOPPED" />
             </map>
@@ -184,6 +218,7 @@
     <configuration name="CandidatApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="17" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <module name="candidat" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.awd.candidat.CandidatApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -191,7 +226,7 @@
     </configuration>
     <configuration name="CanditatureApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="canditature" />
-      <option name="SPRING_BOOT_MAIN_CLASS" value="esprit.canditature.CanditatureApplication" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="esprit.canditature.Service.CanditatureApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>

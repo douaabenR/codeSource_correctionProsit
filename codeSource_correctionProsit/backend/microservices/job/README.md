@@ -1,10 +1,10 @@
 # job microservice
 
-Spring Boot 3.5 / Java 17 service exposing a REST API for **Job** and **Category**
+Spring Boot 3.2.5 / Java 17 service exposing a REST API for **Job** and **Category**
 (one category -> many jobs: `job.category_id -> category.id`), with MySQL and Swagger.
 
 ## 1. Create the database
-MySQL must be running on `localhost:3306` (user `root`, empty password by default).
+MySQL must be running on `localhost:3306` (user `root`, password `12345` by default in `application.properties`).
 
 ```bash
 mysql -u root -p < database/job_db.sql

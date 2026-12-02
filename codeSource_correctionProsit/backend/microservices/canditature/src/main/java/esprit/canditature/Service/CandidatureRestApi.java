@@ -1,4 +1,4 @@
-package esprit.canditature;
+package esprit.canditature.Service;
 
 import java.util.List;
 import java.util.Map;
