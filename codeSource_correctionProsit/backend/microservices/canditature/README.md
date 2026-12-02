@@ -46,6 +46,11 @@ Démarrer Eureka d'abord, puis Candidat et Job, et enfin Candidature. Contrôler
 
 Base URL directe : `http://localhost:8085/mic3/candidature/applications`
 
+Swagger UI : http://localhost:8085/swagger-ui.html  
+OpenAPI JSON : http://localhost:8085/v3/api-docs
+
+Pour l'ouvrir, démarre Eureka, Candidat et Job, puis Candidature avec `mvn spring-boot:run` depuis `backend/microservices/canditature`. Libère le port `8085` si une ancienne instance y tourne, puis recharge Swagger. Dans l'interface, ouvre `applications` et utilise **Try it out**.
+
 | Méthode | Chemin | Résultat |
 |---|---|---|
 | GET | `/` | Liste filtrable par `candidateId` et/ou `jobId` |

@@ -5,20 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="e31c6077-15ac-4e1d-8f8c-d0c9d36ef358" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/src/test/java/com/awd/candidat/CandidatApiIntegrationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/candidat/src/test/java/com/awd/candidat/CandidatApiIntegrationTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/java/esprit/canditature/CandidatureRestApi.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/java/esprit/canditature/Service/CandidatureRestApi.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/java/esprit/canditature/CanditatureApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/java/esprit/canditature/Service/CanditatureApplication.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/test/java/esprit/canditature/CanditatureApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/canditature/src/test/java/esprit/canditature/CanditatureApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/src/test/java/com/awd/job/JobApiIntegrationTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/codeSource_correctionProsit/backend/microservices/job/src/test/java/com/awd/job/JobApiIntegrationTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/codeSource_correctionProsit/documentation/apigatewy/instance candidature.png" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -63,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.32175640310325" />
-      <entry key="MS500" value="3.3943231926330344" />
-      <entry key="S2" value="9.705196721757442" />
-      <entry key="S5" value="17.421385210143054" />
-      <entry key="S10" value="24.2897194426154" />
-      <entry key="S30" value="32.274955973362594" />
-      <entry key="S60" value="34.95736025153352" />
-      <entry key="M2" value="36.43039715983564" />
-      <entry key="M5" value="37.360474406216944" />
-      <entry key="M10" value="37.733786629589645" />
-      <entry key="M15" value="38.182884520508544" />
-      <entry key="M30" value="42.05211920011198" />
-      <entry key="H1" value="58.17325300054126" />
-      <entry key="H2" value="97.71418047339805" />
-      <entry key="H4" value="155.60069354036733" />
-      <entry key="D1" value="266.7295295826066" />
-      <entry key="W1" value="297.39905739033924" />
+      <entry key="MS100" value="1.3978234753625225" />
+      <entry key="MS500" value="2.1763503040972965" />
+      <entry key="S2" value="6.172024667495102" />
+      <entry key="S5" value="12.586899224233173" />
+      <entry key="S10" value="20.657250301598854" />
+      <entry key="S30" value="37.41353646608987" />
+      <entry key="S60" value="48.85003878227707" />
+      <entry key="M2" value="61.45644175740971" />
+      <entry key="M5" value="81.95805371906079" />
+      <entry key="M10" value="101.56553566211518" />
+      <entry key="M15" value="113.7716575524165" />
+      <entry key="M30" value="133.9062086007638" />
+      <entry key="H1" value="159.03146426012785" />
+      <entry key="H2" value="202.87737867163364" />
+      <entry key="H4" value="264.5180274246671" />
+      <entry key="D1" value="384.3712351211122" />
+      <entry key="W1" value="417.8659125547945" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="1.3773617201772954E-288" />
-      <entry key="S10" value="1.4742795581799297E-144" />
-      <entry key="S30" value="1.74668311879133E-48" />
-      <entry key="S60" value="1.8606578623758022E-24" />
-      <entry key="M2" value="1.9268838770366675E-12" />
-      <entry key="M5" value="3.125527611987974E-5" />
-      <entry key="M10" value="0.008087752850835942" />
-      <entry key="M15" value="0.05324551944718432" />
-      <entry key="M30" value="0.3767989778659741" />
-      <entry key="H1" value="1.2029414146572521" />
-      <entry key="H2" value="3.106985351080295" />
-      <entry key="H4" value="6.278983604155481" />
-      <entry key="D1" value="12.841350821829538" />
-      <entry key="W1" value="14.667424500673155" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="2.435716619546956E-188" />
+      <entry key="S30" value="4.448665598083544E-63" />
+      <entry key="S60" value="9.390189175992844E-32" />
+      <entry key="M2" value="4.328719579083033E-16" />
+      <entry key="M5" value="1.0852377788104996E-6" />
+      <entry key="M10" value="0.0015070534424682896" />
+      <entry key="M15" value="0.017370684119751834" />
+      <entry key="M30" value="0.21521703470960335" />
+      <entry key="H1" value="0.9091340851978543" />
+      <entry key="H2" value="2.7010395130893876" />
+      <entry key="H4" value="5.854438052049474" />
+      <entry key="D1" value="12.692388451553416" />
+      <entry key="W1" value="14.642996327214156" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2735039353445592" />
-      <entry key="MS500" value="3.3655004723373314" />
-      <entry key="S2" value="9.683741319619616" />
-      <entry key="S5" value="17.40582190860719" />
-      <entry key="S10" value="24.278823367377214" />
-      <entry key="S30" value="32.27011576476959" />
-      <entry key="S60" value="34.954737126187005" />
-      <entry key="M2" value="36.429029844838105" />
-      <entry key="M5" value="37.35994413398528" />
-      <entry key="M10" value="37.741527352093485" />
-      <entry key="M15" value="38.23566614055009" />
-      <entry key="M30" value="42.42787584835435" />
-      <entry key="H1" value="59.37450981415592" />
-      <entry key="H2" value="100.81897880677647" />
-      <entry key="H4" value="161.87762605895296" />
-      <entry key="D1" value="279.5702555365539" />
-      <entry key="W1" value="312.06638220958183" />
+      <entry key="MS100" value="1.342300047231866" />
+      <entry key="MS500" value="2.1566017962644204" />
+      <entry key="S2" value="6.157367701306171" />
+      <entry key="S5" value="12.574901024264651" />
+      <entry key="S10" value="20.647420053222287" />
+      <entry key="S30" value="37.40760913431126" />
+      <entry key="S60" value="48.84616022854657" />
+      <entry key="M2" value="61.45397967967329" />
+      <entry key="M5" value="81.95671627494148" />
+      <entry key="M10" value="101.56619626015295" />
+      <entry key="M15" value="113.78831598424689" />
+      <entry key="M30" value="134.12052482299742" />
+      <entry key="H1" value="159.9391649336718" />
+      <entry key="H2" value="205.57643470756284" />
+      <entry key="H4" value="270.3705114234476" />
+      <entry key="D1" value="397.06299893354844" />
+      <entry key="W1" value="432.5088083618106" />
     </decayedShown>
   </component>
   <component name="PhpDebugGeneral" listening_started="true" />
